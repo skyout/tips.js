@@ -10,7 +10,7 @@ tips.js is a simple jQuery tooltip plugin.
 Demo
 ----
 
-A demo of the functionality and implementation can be found [here]
+A demo of the functionality and implementation can be found in the demo folder. 
 
 Installation
 ------------
@@ -205,4 +205,3 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 [zip]:https://github.com/slanningGH/tips.js/archive/master.zip
-[here]:http://scott-lanning.com/tips.js/
